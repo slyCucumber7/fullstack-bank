@@ -34,7 +34,7 @@ public class UserAccountService {
 
         UserAccount savingUserAccount = UserAccount.builder()
                 .id(null)
-                .name(user.getNameF() + " " + user.getNameL() + "'s Checking")
+                .name(user.getNameF() + " " + user.getNameL() + "'s Savings")
                 .bankuser(user)
                 .type(AccountType.SAVINGS)
                 .balance(BigDecimal.ZERO)
@@ -46,7 +46,7 @@ public class UserAccountService {
 
         UserAccount invesmentUserAccount = UserAccount.builder()
                 .id(null)
-                .name(user.getNameF() + " " + user.getNameL() + "'s Checking")
+                .name(user.getNameF() + " " + user.getNameL() + "'s Investments")
                 .bankuser(user)
                 .type(AccountType.INVESTMENT)
                 .balance(BigDecimal.ZERO)
