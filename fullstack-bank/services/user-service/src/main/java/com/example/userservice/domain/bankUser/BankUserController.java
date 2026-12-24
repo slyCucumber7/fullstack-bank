@@ -9,7 +9,6 @@ import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
 @AllArgsConstructor
-@RequestMapping("user-service/")
 @RestController
 public class BankUserController {
 
@@ -17,17 +16,7 @@ public class BankUserController {
     private final UserLoginService userLoginService;
     private final UserAccountService userAccountService;
 
-    @GetMapping("users/{userId}")
-//    @Operation(
-//            summary = "Get a record of user information",
-//            description = "Retrieves a record containing user information for a given user, provided a valid user id."
-//    )
-//    @ApiResponses(
-//            {
-//                    @ApiResponse(responseCode = "200", description = "OK", content = @Content(mediaType ="application/json", schema = @Schema(implementation = ResponseWrapper.class))),
-//                    @ApiResponse(responseCode = "404", description = "Not found", content = @Content(mediaType ="application/json", schema = @Schema(implementation = ErrorResponse.class)))
-//            }
-//    )
+    @GetMapping("/users/{userId}")
     public ResponseEntity<ResponseWrapper<BankUserDto>> getUserDetails(@PathVariable Long userId){
 
         BankUserDto dto = bankUserService.getUserFromId(userId);

@@ -1,0 +1,15 @@
+spring:
+  datasource:
+    url: ${NEON_DB_URL}
+    username: ${NEON_DB_USER}
+    password: ${NEON_DB_PASSWORD}
+
+    hikari:
+      minimum-idle: 0
+      idle-timeout: 180000
+      max-lifetime: 240000
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
